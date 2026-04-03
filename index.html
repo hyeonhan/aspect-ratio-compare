@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camera Aspect Ratio Comparator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="css/style.css?v=8">
+</head>
+<body>
+  <div id="app">
+
+    <aside id="sidebar">
+      <div class="logo-header">
+        <img src="logo.png" alt="Logo" class="logo" />
+        <h1>Aspect Ratio<br>Comparator</h1>
+      </div>
+
+      <section class="preset-section">
+        <h2>Preset</h2>
+        <div id="preset-buttons"></div>
+      </section>
+
+      <section class="custom-section">
+        <h2>Custom</h2>
+        <div class="input-row">
+          <input id="custom-input" type="text" placeholder="e.g. 7:5" />
+          <button id="add-custom-btn">Add</button>
+        </div>
+      </section>
+
+      <section class="grid-section disabled-section" id="grid-section">
+        <h2>Grid</h2>
+        <div id="grid-toggle" class="toggle-group">
+          <button class="toggle-btn active" data-grid="none">Off</button>
+          <button class="toggle-btn" data-grid="3">3x3</button>
+          <button class="toggle-btn" data-grid="4">4x4</button>
+        </div>
+      </section>
+
+      <section class="fitmode-section">
+        <h2>Fit by</h2>
+        <div id="fitmode-toggle" class="toggle-group">
+          <button class="toggle-btn active" data-mode="width">Width</button>
+          <button class="toggle-btn" data-mode="height">Height</button>
+        </div>
+      </section>
+
+      <section class="active-section">
+        <h2>Active</h2>
+        <ul id="active-list"></ul>
+      </section>
+
+      <button id="share-btn">URL Share</button>
+    </aside>
+
+    <main id="main">
+      <canvas id="ratio-canvas"></canvas>
+      <div id="tooltip" class="hidden"></div>
+    </main>
+
+  </div>
+
+  <script src="js/data.js?v=8"></script>
+  <script src="js/app.js?v=8"></script>
+</body>
+</html>
